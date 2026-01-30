@@ -1,0 +1,41 @@
+.body{
+   background-color:rgb(177, 131, 131);
+}
+li{
+   list-style-type: none;
+   margin:15px;
+   font-size:20px;
+   color: rgb(64, 63, 63);
+}
+ul{
+   width:100%;
+   display:flex;
+   flex-direction:row;
+   justify-content: flex-end;
+   position: sticky;
+   top:0;
+}
+.client_info{
+   background-color:rgb(247, 189, 189); 
+   width:60%;  
+   border-radius:5px;
+   padding:20px;
+   margin-bottom:20px;
+}
+.cart_inputs{
+   display:flex;
+   justify-content:space-between;
+}
+.cart_input{
+    flex:0.45;
+}
+.label{
+    display:block;
+}
+.cart_input input,select{
+    width:100%;
+    height:24px;
+    padding:5px;
+    border:1px solid rgb(170,170,170);
+    border-radius:4px;
+}

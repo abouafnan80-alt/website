@@ -1,0 +1,66 @@
+body {
+  margin: 0;
+  overflow-x: hidden;
+}
+
+.card {
+  display: flex;  
+  justify-content: center; 
+  gap: 20px;              
+  flex-wrap: wrap;
+  margin-top: 20px;  
+}
+.div_img{
+  max-width: 20%;         
+  height: auto;           
+  border-radius: 10px;    
+}
+
+
+.div_img{
+  width: 100%;
+  border-radius: 10px;
+}
+.big{
+    justify-content:space-around;
+}
+.h1{
+    text-align: center;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
